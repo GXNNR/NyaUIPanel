@@ -1,7 +1,7 @@
 {
-    "version":  "3.1.1",
-    "package":  "https://github.com/GXNNR/NyaUIPanel/releases/download/v3.1.1/NyaUIPanel_3.1.1.zip",
-    "sha256":  "850637852e8a4fe2dc507d2ddd48904e52829d78f81e3c5c5e10f868ec3a8670",
-    "notes":  "Fix: NyaExtensions ya no muestra extensiones repetidas ni nombres con %",
-    "downloadUrl":  "https://github.com/GXNNR/NyaUIPanel/releases/tag/v3.1.1"
+  "version": "3.2.0",
+  "package": "https://github.com/GXNNR/NyaUIPanel/releases/download/v3.2.0/NyaUIPanel_3.2.0.zip",
+  "sha256": "46da2d0d639546a1f29e7ea06bc6587510ccc4753c85ab17cf116e2182c776f5",
+  "notes": "",
+  "downloadUrl": "https://github.com/GXNNR/NyaUIPanel/releases/tag/v3.2.0"
 }
