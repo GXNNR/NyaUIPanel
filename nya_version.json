@@ -1,7 +1,7 @@
 {
-  "version": "3.2.1",
-  "package": "https://github.com/GXNNR/NyaUIPanel/releases/download/v3.2.1/NyaUIPanel_3.2.1.zip",
-  "sha256": "01a2cc8555f51caac35ca9033fa56ffd6162b53450ecf245d94e15f773f47229",
-  "notes": "Hot Fix",
-  "downloadUrl": "https://github.com/GXNNR/NyaUIPanel/releases/tag/v3.2.1"
+  "version": "3.2.3",
+  "package": "https://github.com/GXNNR/NyaUIPanel/releases/download/v3.2.3/NyaUIPanel_3.2.3.zip",
+  "sha256": "8ad31ac958673bc3cbe3260f19e0884de25aa5fa668509f7999a4b0bd16fa011",
+  "notes": "New BeatMarks and AudioGuide. RenderHub rebuilt, NyaParallax redesigned, tools now open inside the panel.",
+  "downloadUrl": "https://github.com/GXNNR/NyaUIPanel/releases/tag/v3.2.3"
 }
